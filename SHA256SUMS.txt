@@ -1,0 +1,6 @@
+5d481fcbef88de0644380cef9b998de676e1f1c52c4c59ada41dbe698e92e652  DawnTick-0.9.2-beta-android-arm32.apk
+3806ce86b26bba3b9f52f4466d0d82cfe2a6c52724eb63625fce4f67641fc422  DawnTick-0.9.2-beta-android-arm64.apk
+6ce49b4a84c00f9342bee22bd7f707de50018b6b9050d04406bcaf424006393c  DawnTick-0.9.2-beta-web.zip
+4cdbc3f45a8dcf16911734d3a483e612f793f815ad7447bb36ab1fa70f218bf9  DawnTick-0.9.2-beta-windows-x64-portable.zip
+b1ab695fea2d088e4ed50ff7a1fa2d05bd513333f09ea89da3b4f479cdddace8  DawnTick-0.9.2-beta-windows-x64-setup.exe
+252ed0eb5bce95c16c7bf08719073f5f913d026aac1e4f4bfa6431f49d203b92  version.json

@@ -1,0 +1,44 @@
+{
+  "schema": 2,
+  "channel": "beta",
+  "version": "0.9.2-beta.1",
+  "tag": "v0.9.2-beta.1",
+  "commit": "d9f70da",
+  "releasedAt": 1796184272753,
+  "notes": "渠道 beta · 来源 main · 提交 d9f70da\n\n### 变更\n\n- AI 功能在测试版与正式版开放：设置 → AI、导入课表「用 AI 识别」、新建日程「用 AI 生成」与「＋」菜单的 AI 助手\n\n### 修复\n\n- 应用打不开或存储回退时，「打开日志」改为打开诊断日志弹窗，可复制全部；Android 可直接分享，不再写进找不到的缓存目录",
+  "artifacts": [
+    "DawnTick-0.9.2-beta-android-arm32.apk",
+    "DawnTick-0.9.2-beta-android-arm64.apk",
+    "DawnTick-0.9.2-beta-web.zip",
+    "DawnTick-0.9.2-beta-windows-x64-portable.zip",
+    "DawnTick-0.9.2-beta-windows-x64-setup.exe"
+  ],
+  "files": {
+    "windowsSetup": {
+      "name": "DawnTick-0.9.2-beta-windows-x64-setup.exe",
+      "size": 5895908,
+      "sha256": "b1ab695fea2d088e4ed50ff7a1fa2d05bd513333f09ea89da3b4f479cdddace8"
+    },
+    "windowsPortable": {
+      "name": "DawnTick-0.9.2-beta-windows-x64-portable.zip",
+      "size": 7821649,
+      "sha256": "4cdbc3f45a8dcf16911734d3a483e612f793f815ad7447bb36ab1fa70f218bf9"
+    },
+    "android": {
+      "name": "DawnTick-0.9.2-beta-android-arm64.apk",
+      "size": 11097094,
+      "sha256": "3806ce86b26bba3b9f52f4466d0d82cfe2a6c52724eb63625fce4f67641fc422"
+    },
+    "android32": {
+      "name": "DawnTick-0.9.2-beta-android-arm32.apk",
+      "size": 8343154,
+      "sha256": "5d481fcbef88de0644380cef9b998de676e1f1c52c4c59ada41dbe698e92e652"
+    },
+    "web": {
+      "name": "DawnTick-0.9.2-beta-web.zip",
+      "size": 837855,
+      "sha256": "6ce49b4a84c00f9342bee22bd7f707de50018b6b9050d04406bcaf424006393c"
+    }
+  },
+  "checksums": "SHA256SUMS.txt"
+}
