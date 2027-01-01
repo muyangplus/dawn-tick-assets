@@ -1,0 +1,6 @@
+4c2bf5e8f315c1e2ae3bd3230e0d9c9dadf0c751eed173e8c4598a2d26891433  DawnTick-0.18.2-release-android-arm64.apk
+8090f0294787974848993410f17475d04fdb8a9b44ca8cbfc2f2fbac620524fc  DawnTick-0.18.2-release-web.zip
+510bee3df7241796b0d0de340b81a9e09c8ab5d8cc98182a04aa8e1b2923ed54  DawnTick-0.18.2-release-windows-x64-portable.zip
+67c6bcfa565e4184bcb1f283c37cb26c70abf474543d9a5f5360cb63930da2c7  DawnTick-0.18.2-release-windows-x64-setup.exe
+6f15afbe2f0af189db59052a952f6e15d33bc3f9b6b2515e31f2cb3ed376a248  version.json
+7dcf66a12b730841db3cfc631a5094d8277dda7f44a5acfe122406e0f92dea74  version.signed.json
